@@ -158,7 +158,11 @@ function trapFocus(event, modal) {
   if (event.key !== 'Tab') return;
   // Recalculate each time: search results and form controls can change.
   const stops = tabStops(modal);
-  const next = getFocusWrapIndex(stops.length, stops.indexOf(document.activeElement), event.shiftKey);
+  const next = getFocusWrapIndex(
+    stops.length,
+    stops.indexOf(document.activeElement),
+    event.shiftKey
+  );
   if (next === null) return;
   event.preventDefault();
   if (next === -1) {
@@ -219,6 +223,7 @@ export function closeModal(modalId) {
 
   // Keep the existing closing animation, but cancel stale callbacks on reopen.
   modal.classList.add('closing');
+  const timer = setTimeout(finish, 250);
   const cleanup = () => {
     clearTimeout(timer);
     modal.removeEventListener('animationend', finish);
@@ -229,7 +234,6 @@ export function closeModal(modalId) {
     cleanup();
     modal.classList.remove('closing', 'active');
   }
-  const timer = setTimeout(finish, 250);
   closingDialogs.set(modal, cleanup);
   modal.addEventListener('animationend', finish);
 }
