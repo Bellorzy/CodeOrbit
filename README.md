@@ -1,23 +1,21 @@
 <a id="readme-top"></a>
 
 <p align="center">
-  <a href="https://letscook-organization.github.io/CodeOrbit/">
-    <img src=".github/readme/hero.svg" width="100%" alt="CodeOrbit by Let's Cook, Diwali 2026. Track what you learn in coding: skills, study time, projects and goals, in one place. Free, private, no sign-up.">
+  <a href="https://bellorzy.github.io/CodeOrbit/">
+    <img src=".github/readme/hero.svg" width="100%" alt="CodeOrbit by Bellorzy. Track what you learn in coding: skills, study time, projects and goals, in one place. Free, private, no sign-up.">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://letscook-organization.github.io/CodeOrbit/"><img src="https://img.shields.io/badge/Open_the_app-Live-B8002F?style=for-the-badge&labelColor=0A0A0B" alt="Open the live app"></a>
-  <a href="https://github.com/LetsCook-Organization/CodeOrbit/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/LetsCook-Organization/CodeOrbit/ci.yml?branch=main&style=for-the-badge&label=checks&labelColor=0A0A0B" alt="Checks: lint, format and tests"></a>
-  <a href="https://github.com/LetsCook-Organization/CodeOrbit/releases"><img src="https://img.shields.io/github/v/release/LetsCook-Organization/CodeOrbit?style=for-the-badge&label=version&color=F5F5F4&labelColor=0A0A0B" alt="Latest version"></a>
-  <a href="https://github.com/LetsCook-Organization/CodeOrbit/issues?q=is%3Aopen+label%3A%22good+first+issue%22"><img src="https://img.shields.io/github/issues/LetsCook-Organization/CodeOrbit/good%20first%20issue?style=for-the-badge&label=good%20first%20issues&color=B8002F&labelColor=0A0A0B" alt="Good first issues"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-F5F5F4?style=for-the-badge&labelColor=0A0A0B" alt="MIT license"></a>
-  <!-- diwali: remove after the festival -->
-  <a href="https://github.com/LetsCook-Organization/CodeOrbit/releases/tag/v0.2.0"><img src="https://img.shields.io/badge/released_on-Diwali_2026-FFB547?style=for-the-badge&labelColor=0A0A0B" alt="Released on Diwali 2026"></a>
+  <a href="https://bellorzy.github.io/CodeOrbit/"><img src="https://img.shields.io/badge/Open_the_app-Live-1F6FD6?style=for-the-badge&labelColor=070C17" alt="Open the live app"></a>
+  <a href="https://github.com/Bellorzy/CodeOrbit/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Bellorzy/CodeOrbit/ci.yml?branch=main&style=for-the-badge&label=checks&labelColor=070C17" alt="Checks: lint, format and tests"></a>
+  <a href="https://github.com/Bellorzy/CodeOrbit/releases"><img src="https://img.shields.io/github/v/release/Bellorzy/CodeOrbit?style=for-the-badge&label=version&color=E8ECF3&labelColor=070C17" alt="Latest version"></a>
+  <a href="https://github.com/Bellorzy/CodeOrbit/issues?q=is%3Aopen+label%3A%22good+first+issue%22"><img src="https://img.shields.io/github/issues/Bellorzy/CodeOrbit/good%20first%20issue?style=for-the-badge&label=good%20first%20issues&color=1F6FD6&labelColor=070C17" alt="Good first issues"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-E8ECF3?style=for-the-badge&labelColor=070C17" alt="MIT license"></a>
 </p>
 
 <p align="center">
-  <a href="https://letscook-organization.github.io/CodeOrbit/"><b>Open the app</b></a>
+  <a href="https://bellorzy.github.io/CodeOrbit/"><b>Open the app</b></a>
   &nbsp;·&nbsp;
   <a href="#01--the-problem"><b>What is this?</b></a>
   &nbsp;·&nbsp;
@@ -26,12 +24,6 @@
   <a href="#08--your-first-contribution-step-by-step"><b>Contribute</b></a>
   &nbsp;·&nbsp;
   <a href="#11--questions"><b>FAQ</b></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/LetsCook-Organization/CodeOrbit/releases/tag/v0.2.0">
-    <img src=".github/readme/diwali.svg" width="100%" alt="Released on Diwali. CodeOrbit v0.2.0, 8 November 2026. Happy Diwali from Let's Cook: may your code compile and your lamps stay lit.">
-  </a>
 </p>
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
@@ -45,7 +37,7 @@
 | **What does it cost?** | Nothing. No sign-up, no account, nothing to install. |
 | **Where is my data?** | Only in your own browser, on your own computer. We never see it. |
 | **How finished is it?** | **Version 0.2.0.** It works, but it is young. There are open issues if you want to help. |
-| **Who makes it?** | [Let's Cook](#12--about-lets-cook), an open-source tech community. |
+| **Who makes it?** | [Bellorzy](#12--about-bellorzy) (formerly Let's Cook), a student-founded tech brand. |
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -165,7 +157,7 @@ There is **no server and no database**. CodeOrbit is a single web page. Everythi
 
 ### Option A: use it online (easiest)
 
-1. Open **[letscook-organization.github.io/CodeOrbit](https://letscook-organization.github.io/CodeOrbit/)**.
+1. Open **[bellorzy.github.io/CodeOrbit](https://bellorzy.github.io/CodeOrbit/)**.
 2. It starts empty. That is on purpose: it is *your* data.
 3. Want to look around first? Press **Try it with sample data first** on the first screen (or later: **Settings → Your data → Load sample data**). **Settings → Your data → Delete all my data** empties it again.
 
@@ -174,7 +166,7 @@ There is **no server and no database**. CodeOrbit is a single web page. Everythi
 You need [Git](https://git-scm.com/) and a browser. No `npm install`, no build step.
 
 ```bash
-git clone https://github.com/LetsCook-Organization/CodeOrbit.git
+git clone https://github.com/Bellorzy/CodeOrbit.git
 cd CodeOrbit
 python -m http.server 3000
 ```
@@ -198,7 +190,7 @@ CodeOrbit/
 ├── assets/
 │   ├── css/              ← how it looks (colours, layout, animations, mobile)
 │   ├── fonts/            ← Inter and JetBrains Mono, served from here (no font website)
-│   ├── images/           ← Let's Cook mark and app icons
+│   ├── images/           ← CodeOrbit mark and app icons
 │   └── js/
 │       ├── app.js        ← START HERE. Starts the app and connects everything.
 │       ├── storage.js    ← the memory. The ONLY file that reads and writes your data.
@@ -259,36 +251,33 @@ If you understand this loop, you understand the app.
 
 An **issue** is a to-do item for the project. Every CodeOrbit issue tells you **what is wrong, which files to change, and when it counts as done**, so you never have to guess.
 
-<!-- diwali: remove after the festival -->
-> 🪔 **Diwali challenge:** light your first lamp in open source. Pick one of the good first issues below, comment to claim it, and open your first pull request this festival week.
-
 ### 🟢 Good first issues: small, a few hours, perfect for your first contribution
 
 | # | What to do | Area |
 | :--- | :--- | :--- |
-| [#8](https://github.com/LetsCook-Organization/CodeOrbit/issues/8) | "Days left" on goals and projects can be one day off, depending on your timezone and the time of day | bug · dates |
-| [#10](https://github.com/LetsCook-Organization/CodeOrbit/issues/10) | Restoring a backup turns a 0-minute session into 30 minutes | bug · data |
-| [#11](https://github.com/LetsCook-Organization/CodeOrbit/issues/11) | Add tests for the date and duration helpers | tests |
-| [#12](https://github.com/LetsCook-Organization/CodeOrbit/issues/12) | Add real screenshots of the app to this README | docs |
+| [#8](https://github.com/Bellorzy/CodeOrbit/issues/8) | "Days left" on goals and projects can be one day off, depending on your timezone and the time of day | bug · dates |
+| [#10](https://github.com/Bellorzy/CodeOrbit/issues/10) | Restoring a backup turns a 0-minute session into 30 minutes | bug · data |
+| [#11](https://github.com/Bellorzy/CodeOrbit/issues/11) | Add tests for the date and duration helpers | tests |
+| [#12](https://github.com/Bellorzy/CodeOrbit/issues/12) | Add real screenshots of the app to this README | docs |
 
 ### 🟡 Medium: a day or two, touches several files
 
 | # | What to do | Area |
 | :--- | :--- | :--- |
-| [#14](https://github.com/LetsCook-Organization/CodeOrbit/issues/14) | Keep keyboard focus inside pop-ups, and return it when they close | accessibility |
-| [#15](https://github.com/LetsCook-Organization/CodeOrbit/issues/15) | Test every screen using only a keyboard and a screen reader, and report what breaks | accessibility |
-| [#16](https://github.com/LetsCook-Organization/CodeOrbit/issues/16) | Add browser tests that click through the app automatically | tests |
-| [#17](https://github.com/LetsCook-Organization/CodeOrbit/issues/17) | Upgrade old saved data safely when the data format changes | data |
-| [#19](https://github.com/LetsCook-Organization/CodeOrbit/issues/19) | Export a progress report as Markdown and CSV | feature |
+| [#14](https://github.com/Bellorzy/CodeOrbit/issues/14) | Keep keyboard focus inside pop-ups, and return it when they close | accessibility |
+| [#15](https://github.com/Bellorzy/CodeOrbit/issues/15) | Test every screen using only a keyboard and a screen reader, and report what breaks | accessibility |
+| [#16](https://github.com/Bellorzy/CodeOrbit/issues/16) | Add browser tests that click through the app automatically | tests |
+| [#17](https://github.com/Bellorzy/CodeOrbit/issues/17) | Upgrade old saved data safely when the data format changes | data |
+| [#19](https://github.com/Bellorzy/CodeOrbit/issues/19) | Export a progress report as Markdown and CSV | feature |
 
 ### 🔴 Hard: needs a plan agreed in the comments first
 
 | # | What to do | Area |
 | :--- | :--- | :--- |
-| [#20](https://github.com/LetsCook-Organization/CodeOrbit/issues/20) | Import your real coding activity from GitHub | feature |
+| [#20](https://github.com/Bellorzy/CodeOrbit/issues/20) | Import your real coding activity from GitHub | feature |
 
 > [!TIP]
-> Already done: the first-visit screen ([#13](https://github.com/LetsCook-Organization/CodeOrbit/issues/13)) and backup reminders ([#18](https://github.com/LetsCook-Organization/CodeOrbit/issues/18)). The always-up-to-date list is on the **[Issues page](https://github.com/LetsCook-Organization/CodeOrbit/issues)**. Filter by [`good first issue`](https://github.com/LetsCook-Organization/CodeOrbit/issues?q=is%3Aopen+label%3A%22good+first+issue%22) or [`help wanted`](https://github.com/LetsCook-Organization/CodeOrbit/issues?q=is%3Aopen+label%3A%22help+wanted%22).
+> Already done: the first-visit screen ([#13](https://github.com/Bellorzy/CodeOrbit/issues/13)) and backup reminders ([#18](https://github.com/Bellorzy/CodeOrbit/issues/18)). The always-up-to-date list is on the **[Issues page](https://github.com/Bellorzy/CodeOrbit/issues)**. Filter by [`good first issue`](https://github.com/Bellorzy/CodeOrbit/issues?q=is%3Aopen+label%3A%22good+first+issue%22) or [`help wanted`](https://github.com/Bellorzy/CodeOrbit/issues?q=is%3Aopen+label%3A%22help+wanted%22).
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -348,11 +337,11 @@ The live site updates **only when all checks pass**, and the `main` branch is pr
 
 **✅ Done in v0.1.0:** Home, skills, study sessions, projects, goals, 10 badges, 5 charts, the 0–100 progress score, search, backup and restore, automatic checks and tests.
 
-**✅ Done in v0.2.0 (see [CHANGELOG](CHANGELOG.md)):** a calmer new design, a first-visit screen ([#13](https://github.com/LetsCook-Organization/CodeOrbit/issues/13)), one-tap "+30 min", "Your week in review", backup reminders ([#18](https://github.com/LetsCook-Organization/CodeOrbit/issues/18)), working offline and installing as an app.
+**✅ Done in v0.2.0 (see [CHANGELOG](CHANGELOG.md)):** a calmer new design, a first-visit screen ([#13](https://github.com/Bellorzy/CodeOrbit/issues/13)), one-tap "+30 min", "Your week in review", backup reminders ([#18](https://github.com/Bellorzy/CodeOrbit/issues/18)), working offline and installing as an app.
 
-**🔧 Next:** fix the open bugs ([#8](https://github.com/LetsCook-Organization/CodeOrbit/issues/8), [#10](https://github.com/LetsCook-Organization/CodeOrbit/issues/10)), keyboard and screen-reader support ([#14](https://github.com/LetsCook-Organization/CodeOrbit/issues/14), [#15](https://github.com/LetsCook-Organization/CodeOrbit/issues/15)), browser tests ([#16](https://github.com/LetsCook-Organization/CodeOrbit/issues/16)), safe data upgrades ([#17](https://github.com/LetsCook-Organization/CodeOrbit/issues/17)).
+**🔧 Next:** fix the open bugs ([#8](https://github.com/Bellorzy/CodeOrbit/issues/8), [#10](https://github.com/Bellorzy/CodeOrbit/issues/10)), keyboard and screen-reader support ([#14](https://github.com/Bellorzy/CodeOrbit/issues/14), [#15](https://github.com/Bellorzy/CodeOrbit/issues/15)), browser tests ([#16](https://github.com/Bellorzy/CodeOrbit/issues/16)), safe data upgrades ([#17](https://github.com/Bellorzy/CodeOrbit/issues/17)).
 
-**🌌 Later:** Markdown/CSV reports ([#19](https://github.com/LetsCook-Organization/CodeOrbit/issues/19)), importing real activity from GitHub ([#20](https://github.com/LetsCook-Organization/CodeOrbit/issues/20)), a focus timer.
+**🌌 Later:** Markdown/CSV reports ([#19](https://github.com/Bellorzy/CodeOrbit/issues/19)), importing real activity from GitHub ([#20](https://github.com/Bellorzy/CodeOrbit/issues/20)), a focus timer.
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
@@ -391,29 +380,22 @@ Because it is still early. Below 1.0, features and the way data is saved may sti
 <details>
 <summary><b>I found a bug or have an idea.</b></summary>
 <br>
-Open an <a href="https://github.com/LetsCook-Organization/CodeOrbit/issues/new/choose">issue</a> and pick the bug report or feature request form. For a <b>security</b> problem, please do <b>not</b> open a public issue; follow <a href="SECURITY.md">SECURITY.md</a> instead.
+Open an <a href="https://github.com/Bellorzy/CodeOrbit/issues/new/choose">issue</a> and pick the bug report or feature request form. For a <b>security</b> problem, please do <b>not</b> open a public issue; follow <a href="SECURITY.md">SECURITY.md</a> instead.
 </details>
 
 <details>
 <summary><b>I have never used Git. Can I still help?</b></summary>
 <br>
-Yes. Start with issue <a href="https://github.com/LetsCook-Organization/CodeOrbit/issues/12">#12</a> (screenshots) or <a href="https://github.com/LetsCook-Organization/CodeOrbit/issues/15">#15</a> (testing with a keyboard), which need very little code. Follow the steps in <a href="#08--your-first-contribution-step-by-step">section 08</a>, and ask in the issue if anything is unclear.
+Yes. Start with issue <a href="https://github.com/Bellorzy/CodeOrbit/issues/12">#12</a> (screenshots) or <a href="https://github.com/Bellorzy/CodeOrbit/issues/15">#15</a> (testing with a keyboard), which need very little code. Follow the steps in <a href="#08--your-first-contribution-step-by-step">section 08</a>, and ask in the issue if anything is unclear.
 </details>
 
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
-## 12 — About Let's Cook
+## 12 — About Bellorzy
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/letscook-logo-dark.png">
-    <img src=".github/readme/letscook-logo-light.png" width="300" alt="Let's Cook logo. Codere, Aedificare, Vincere.">
-  </picture>
-</p>
+**Bellorzy** is a student-founded tech brand from India. It was called **Let's Cook** until January 2027, which is why some older posts and links still use that name. CodeOrbit is one of its open-source projects: built in public so that learners can practise real teamwork with Git, GitHub, code review and shipping.
 
-**Let's Cook — The Foundry** is a national tech community. CodeOrbit is one of its open-source projects: built in public so that learners can practise real teamwork with Git, GitHub, code review and shipping.
-
-Our motto is Latin: ***Codere, Aedificare, Vincere.*** It means ***Code. Build. Win.***
+Our tagline: ***See the Unseen.***
 
 ## License
 
@@ -421,16 +403,13 @@ CodeOrbit is free and open source under the **[MIT License](LICENSE)**. You can 
 
 <br>
 
-<!-- diwali: remove after the festival -->
-<p align="center"><i>Happy Diwali from all of us at Let's Cook. May your code compile and your lamps stay lit.</i></p>
-
 <p align="center">
-  <img src=".github/readme/footer.svg" width="100%" alt="Built by Let's Cook, The Foundry. Codere, Aedificare, Vincere: Code. Build. Win. Happy Diwali: v0.2.0 released 8 November 2026.">
+  <img src=".github/readme/footer.svg" width="100%" alt="Built by Bellorzy. See the Unseen.">
 </p>
 
 <p align="center">
-  <a href="https://letscook-organization.github.io/CodeOrbit/">Live app</a> ·
-  <a href="https://github.com/LetsCook-Organization/CodeOrbit/issues">Issues</a> ·
+  <a href="https://bellorzy.github.io/CodeOrbit/">Live app</a> ·
+  <a href="https://github.com/Bellorzy/CodeOrbit/issues">Issues</a> ·
   <a href="CONTRIBUTING.md">Contributing</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="#readme-top">Back to top ↑</a>

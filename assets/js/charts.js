@@ -10,25 +10,25 @@ class ChartManager {
     this.instances = new Map();
   }
 
-  /** Chart colours: dark background, greys, one crimson (D-020). */
+  /** Chart colours: navy background, cool greys, one azure (D-020, D-027). */
   getColors() {
     return {
-      textColor: '#8F8F95',
-      gridColor: 'rgba(44, 44, 49, 0.7)',
-      tooltipBg: '#121214',
-      tooltipText: '#EBEBEA',
-      tooltipBorder: '#3A3A40',
-      bar: '#B9B9BE',
-      accent: '#B8002F',
+      textColor: '#8A94A6',
+      gridColor: 'rgba(38, 50, 74, 0.7)',
+      tooltipBg: '#101A2C',
+      tooltipText: '#E8ECF3',
+      tooltipBorder: '#33405A',
+      bar: '#B4BCCB',
+      accent: '#1F6FD6',
       palette: [
-        '#B8002F',
-        '#EBEBEA',
-        '#8F8F95',
-        '#FF4D6A',
-        '#4A4A52',
-        '#B9B9BE',
-        '#2C2C31',
-        '#6B6B72'
+        '#1F6FD6',
+        '#E8ECF3',
+        '#8A94A6',
+        '#5EAEFF',
+        '#46546F',
+        '#B4BCCB',
+        '#26324A',
+        '#FF9A3C'
       ]
     };
   }
@@ -154,8 +154,8 @@ class ChartManager {
     }
 
     const fillGrad = ctx.createLinearGradient(0, 0, 0, 280);
-    fillGrad.addColorStop(0, 'rgba(184, 0, 47, 0.22)');
-    fillGrad.addColorStop(1, 'rgba(184, 0, 47, 0)');
+    fillGrad.addColorStop(0, 'rgba(31, 111, 214, 0.24)');
+    fillGrad.addColorStop(1, 'rgba(31, 111, 214, 0)');
 
     const chart = new Chart(ctx, {
       type: 'line',

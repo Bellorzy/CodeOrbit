@@ -1,7 +1,7 @@
 # CodeOrbit — Architecture & System Design
 
 **In one line:** a free study tracker for developers that keeps everything in your own browser  
-**Organization:** LET'S COOK — THE FOUNDRY  
+**Organization:** Bellorzy  
 **Version:** 0.2.0 (see [CHANGELOG](../CHANGELOG.md))  
 
 ---
@@ -55,10 +55,10 @@ codeorbit/
 │   │   ├── achievements.js     # Badge rules and the Badges page (route #achievements)
 │   │   ├── analytics.js        # Progress page (route #analytics): score, badges count, charts, "What we noticed"
 │   │   ├── settings.js         # Profile, profile picture, study goals, sounds, backup/restore, sample data, install
-│   │   └── charts.js           # Chart.js setup (black, white, grey, crimson) & lifecycle
+│   │   └── charts.js           # Chart.js setup (navy, white, grey, azure) & lifecycle
 │   ├── fonts/                  # Inter + JetBrains Mono (SIL OFL), served locally (D-021)
 │   └── images/
-│       ├── letscook-mark-dark.png  # Let's Cook mark used in the app
+│       ├── codeorbit-mark.svg      # CodeOrbit mark (top bar, Home orbit, Settings)
 │       └── icon-*.png, apple-touch-icon.png, favicon-32.png  # App icons (manifest, browser tab)
 ├── tests/
 │   ├── *.test.js               # Unit tests (node:test): utils, storage, badges, navigation, offline list
@@ -79,7 +79,7 @@ codeorbit/
     └── readme/                 # README graphics; src/build.py makes them
 ```
 
-**Deployment:** GitHub Pages, owned by the LetsCook-Organization org, deployed by `.github/workflows/ci.yml` on every push to `main`, **only after ESLint, Prettier and the unit tests pass**. See `DECISIONS.md` D-012, D-014 and D-015.
+**Deployment:** GitHub Pages, owned by the Bellorzy org, deployed by `.github/workflows/ci.yml` on every push to `main`, **only after ESLint, Prettier and the unit tests pass**. See `DECISIONS.md` D-012, D-014 and D-015.
 
 ---
 

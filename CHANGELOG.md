@@ -8,6 +8,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Changed
+- Let's Cook is now **Bellorzy**. The app has a new look to match: deep navy with an azure accent, and orange for warnings.
+- CodeOrbit has its own icon: a planet with a ring and a small orange moon, in the top bar, on Home, in Settings and as the installed app icon.
+- The app moved to a new address: **bellorzy.github.io/CodeOrbit**. Data saved at the old address does not move by itself.
+
 ### Fixed
 - Goal and project deadlines now show the correct local-day countdown in every timezone.
 - Finished projects with past target dates now say when they were due instead of showing a late countdown.
@@ -49,7 +54,7 @@ A calmer, simpler CodeOrbit that works offline and reminds you to back up.
 - Search results can be opened with the keyboard.
 - Pop-ups (add study time, add skill, search, and the rest) now slide in and fade out instead of appearing and disappearing in one jump. The motion is turned off if your device asks for reduced motion.
 - A brand-new account with nothing logged showed a progress score of 20/100. It now shows 0 until the first session is added.
-- "Your best day" on the Progress page (called "Peak Velocity Day" before) showed the previous weekday for users west of UTC (e.g. Saturday counted as Friday in the US). ([#9](https://github.com/LetsCook-Organization/CodeOrbit/issues/9), [#21](https://github.com/LetsCook-Organization/CodeOrbit/pull/21), thanks [@bfs2021](https://github.com/bfs2021))
+- "Your best day" on the Progress page (called "Peak Velocity Day" before) showed the previous weekday for users west of UTC (e.g. Saturday counted as Friday in the US). ([#9](https://github.com/Bellorzy/CodeOrbit/issues/9), [#21](https://github.com/Bellorzy/CodeOrbit/pull/21), thanks [@bfs2021](https://github.com/bfs2021))
 - **Settings → Sounds did nothing**, and the app chimed on every saved change and clicked on every pop-up. Now the only sound is the chime when you earn a badge, and turning Sounds off turns it off.
 - The weekly goal was 12 hours on some screens and 10 on others when you had not set one. It is 10 everywhere now.
 - A weekly goal like 10.5 hours, saved from "Your week in review", could not be saved again in Settings. Half hours now work in both.
@@ -71,11 +76,11 @@ A calmer, simpler CodeOrbit that works offline and reminds you to back up.
 
 ## [0.1.0] - 2026-11-07
 
-First public version under the LetsCook-Organization GitHub org.
+First public version under the Bellorzy GitHub org.
 
 ### Added
 - Skill Universe, Mission Logs, Space Missions (projects), Milestones (goals), Command Center dashboard, 10 achievements, 5 analytics charts, command palette (`Ctrl+K`), dark/light themes, JSON export/import.
-- Live site on GitHub Pages: <https://letscook-organization.github.io/CodeOrbit/>, deployed automatically on every push to `main`.
+- Live site on GitHub Pages: <https://bellorzy.github.io/CodeOrbit/>, deployed automatically on every push to `main`.
 - `docs/DECISIONS.md` (why things are built the way they are) and `docs/FLOW.md` (how code execution moves between files).
 - This changelog.
 
@@ -100,6 +105,6 @@ First public version under the LetsCook-Organization GitHub org.
 ### Removed
 - The broken GitHub Pages workflow that failed on every push (replaced by a working one), and duplicate copies of the contributing/security/conduct docs in `docs/`.
 
-[Unreleased]: https://github.com/LetsCook-Organization/CodeOrbit/compare/v0.2.0...HEAD
-[0.2.0]: https://github.com/LetsCook-Organization/CodeOrbit/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/LetsCook-Organization/CodeOrbit/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Bellorzy/CodeOrbit/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/Bellorzy/CodeOrbit/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/Bellorzy/CodeOrbit/releases/tag/v0.1.0

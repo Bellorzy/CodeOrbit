@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for reporting an issue in **CodeOrbit** under **LET'S COOK — THE FOUNDRY**!
+        Thank you for reporting an issue in **CodeOrbit** under **Bellorzy**!
         Please fill out this form to help us diagnose and fix the problem.
 
   - type: textarea

@@ -40,7 +40,7 @@ Execution flow is documented separately in [`FLOW.md`](FLOW.md).
 ### D-002: Use an absolute URL for the Contributing link in the PR template
 - **Date:** 2026-11-07 · **Status:** Accepted
 - **Context:** `.github/PULL_REQUEST_TEMPLATE.md` linked to `CONTRIBUTING.md` with a relative path.
-- **Decision:** Link to `https://github.com/LetsCook-Organization/CodeOrbit/blob/main/CONTRIBUTING.md`.
+- **Decision:** Link to `https://github.com/Bellorzy/CodeOrbit/blob/main/CONTRIBUTING.md`.
 - **Why:** A PR template's text is copied into each PR description. Relative links there resolve against the PR page (`/pull/N`), not the template file, so any relative path returns 404.
 - **Trade-off accepted:** The URL hard-codes the org, repo name and `main` branch. Renaming the default branch will break it (repo renames are redirected by GitHub).
 - **Alternatives rejected:** Removing the link (contributors lose the pointer to the rules).
@@ -146,10 +146,10 @@ Execution flow is documented separately in [`FLOW.md`](FLOW.md).
 3. Update `src` and `integrity` in `index.html`, open the app, and check that the console shows no integrity errors and icons/charts render.
 4. Add a decision entry if the upgrade changes behaviour.
 
-### D-012: Host on GitHub Pages under the LetsCook-Organization org (replaces Render)
+### D-012: Host on GitHub Pages under the Bellorzy org (replaces Render)
 - **Date:** 2026-11-07 · **Status:** Accepted · Supersedes D-004
-- **Context:** After D-004 it turned out the Render service was created from a contributor's **personal** Render account and connected to a personal copy of the repo, not to `LetsCook-Organization/CodeOrbit`. None of the org repo's pushes deployed: the live site stayed on the morning's version (demo data, date bugs, unpinned scripts) while `main` moved on. The risk D-004 accepted ("deploys depend on an account outside the GitHub org") had already happened.
-- **Decision:** Deploy with GitHub Pages from this repo via `.github/workflows/deploy-pages.yml` on every push to `main`. Live URL: `https://letscook-organization.github.io/CodeOrbit/`. The personal Render service is to be suspended by its owner.
+- **Context:** After D-004 it turned out the Render service was created from a contributor's **personal** Render account and connected to a personal copy of the repo, not to `Bellorzy/CodeOrbit`. None of the org repo's pushes deployed: the live site stayed on the morning's version (demo data, date bugs, unpinned scripts) while `main` moved on. The risk D-004 accepted ("deploys depend on an account outside the GitHub org") had already happened.
+- **Decision:** Deploy with GitHub Pages from this repo via `.github/workflows/deploy-pages.yml` on every push to `main`. Live URL: `https://bellorzy.github.io/CodeOrbit/`. The personal Render service is to be suspended by its owner.
 - **Why:**
   - The org owns the repo, the deploy, and the URL. No personal account can silently stop deployments or serve a different version.
   - Free, HTTPS, no extra account, and the deploy status is visible as a check on every commit.
@@ -259,7 +259,7 @@ Execution flow is documented separately in [`FLOW.md`](FLOW.md).
 
 ### D-018: Never echo raw input into HTML; drop malformed dates on import
 - **Date:** 2026-11-07 · **Status:** Accepted · Amends B-007
-- **Context:** An open-source readiness audit tested a deliberately malicious backup file (an HTML/JS payload in every field) in Chrome across all 8 pages. **6 payloads executed**: `formatDate()` returned an invalid date string unchanged and its result is inserted with `innerHTML` (activity dates, goal deadlines, skill and project target dates, achievement unlock times), and Analytics printed the top skill name unescaped. A dashboard project status was also unescaped. All other fields were already escaped, and `javascript:` links were already blocked *(correction, 2026-11-08: they were not. The test file used the wrong field names, `github`/`demo` instead of `githubUrl`/`liveDemoUrl`, so project links were never tested; a `javascript:` link from a backup file was rendered and would run when clicked. Fixed with `safeUrl()`, see D-026)*. Risk: anyone importing a backup shared by someone else. The live site shares an origin (`letscook-organization.github.io`) with every other Pages site of the org, so script running there could read their `localStorage` too.
+- **Context:** An open-source readiness audit tested a deliberately malicious backup file (an HTML/JS payload in every field) in Chrome across all 8 pages. **6 payloads executed**: `formatDate()` returned an invalid date string unchanged and its result is inserted with `innerHTML` (activity dates, goal deadlines, skill and project target dates, achievement unlock times), and Analytics printed the top skill name unescaped. A dashboard project status was also unescaped. All other fields were already escaped, and `javascript:` links were already blocked *(correction, 2026-11-08: they were not. The test file used the wrong field names, `github`/`demo` instead of `githubUrl`/`liveDemoUrl`, so project links were never tested; a `javascript:` link from a backup file was rendered and would run when clicked. Fixed with `safeUrl()`, see D-026)*. Risk: anyone importing a backup shared by someone else. The live site shares an origin (`bellorzy.github.io`) with every other Pages site of the org, so script running there could read their `localStorage` too.
 - **Decision:**
   1. `formatDate()` (and so `formatRelativeTime()`) returns `'N/A'` or `'Invalid date'`, **never its input**.
   2. Escape the remaining user-controlled values (top skill name, project status, date-group label).
@@ -361,6 +361,18 @@ Execution flow is documented separately in [`FLOW.md`](FLOW.md).
 - **Why:** A setting that does nothing, or a doc that names a button that does not exist, costs trust in everything else. Each bug above was reproduced first (in the browser or a unit test) and has a test now: 88 unit tests in 4 timezones, plus the browser checks for offline use, XSS (0 payloads run, 0 unsafe links) and the Home features.
 - **Trade-off accepted:** Renaming ids and classes breaks any personal user style or script that targeted the old names (none known). Old backups named `codeorbit-universe-*.json` still restore; only new downloads get the new name. Sample data used for real stops being "sample" after one edit, so a person who only tries it out by adding one session will see a backup reminder.
 - **Alternatives rejected:** Keeping the old names with comments: every new contributor would have to learn that "cyan" means white. Making all success messages chime again and relabelling the setting: the founder asked for a calm app; one sound is enough.
+
+### D-027: Let's Cook is now Bellorzy: new name, organisation, colours and app icon
+- **Date:** 2027-01-01 · **Status:** Accepted · Supersedes the brand parts of D-017, D-020, D-024, D-025
+- **Context:** Let's Cook renamed itself **Bellorzy** (tagline *See the Unseen*), and the GitHub organisation moved from `LetsCook-Organization` to `Bellorzy`. CodeOrbit still carried the old name, the "LC" logo, the crimson colour, the Latin motto and the Diwali launch theme.
+- **Decision:**
+  1. **Name and links:** every "Let's Cook" in the docs, templates, licence and app becomes "Bellorzy". All repo links use `github.com/Bellorzy/CodeOrbit` and the live app is `bellorzy.github.io/CodeOrbit`. Old release notes in `CHANGELOG.md` and old decisions here keep the old name, because they describe what was true then. The contact email stays `foundry@letscook.co.in` until a Bellorzy address exists.
+  2. **Colours:** deep navy surfaces (`#070C17` → `#15213A`), one azure accent (`#1F6FD6` for fills with white text, 4.9:1; `#5EAEFF` for text and focus rings on navy, 7.4:1 or more), and Bellorzy orange `#FF9A3C` only as the warning colour. Danger becomes a red that no longer matches the accent (`#FF5D6C`). All tokens stay in `style.css`; charts, profile pictures, the starfield and the manifest follow them.
+  3. **Icon:** CodeOrbit gets its own mark, a planet with a ring and an orange moon (`assets/images/codeorbit-mark.svg`), used in the top bar, the centre of the Home orbit, Settings, the app icons and the README graphics. It replaces `letscook-mark-dark.png`. Offline cache bumped to `codeorbit-v3` because a file was removed.
+  4. **README:** the Diwali theme is removed (badge, release-note banner, challenge line, festive graphics), the README graphics are rebuilt in the new colours, and section 12 explains the name change.
+- **Why:** A product's own icon (like most apps from one company) lets CodeOrbit keep its identity if the company brand changes again, and it was available today, whereas the Bellorzy owl logo file is not in the repo yet.
+- **Trade-off accepted:** GitHub redirects old repo and git links, but **not** GitHub Pages: `letscook-organization.github.io/CodeOrbit` from the launch posts now shows a 404. Browser storage belongs to the address, so anyone who used the app at the old address starts empty at the new one, and cannot open the old page to download a backup any more. Their data is still in their browser; it could only be recovered by serving a small page at the old address again (an organisation named `LetsCook-Organization` with a `CodeOrbit` Pages repo), which would also end GitHub's redirects for the old repo links. Not done: the app was two months old with few users.
+- **Alternatives rejected:** Keeping the old organisation name to protect the old link: the founder chose a clean rename. Using the Bellorzy owl as the app icon: possible later, but a tiny detailed owl reads poorly at 32 px and the file is not available yet.
 
 ---
 

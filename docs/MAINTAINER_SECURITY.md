@@ -1,7 +1,7 @@
 # CodeOrbit — Maintainer Security Guidance & Checklist
 
-**Organization:** LET'S COOK — THE FOUNDRY  
-**Target Repository:** `LetsCook-Organization/CodeOrbit`  
+**Organization:** Bellorzy  
+**Target Repository:** `Bellorzy/CodeOrbit`  
 **Document Classification:** Maintainer Administrative Guidelines  
 
 > [!IMPORTANT]

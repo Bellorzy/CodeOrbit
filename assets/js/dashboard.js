@@ -2,7 +2,7 @@
  * CODEORBIT — HOME PAGE MODULE
  * Home answers one question: "how is my week going, and what is next?"
  *   - greeting + hours studied in the last 7 days against the weekly goal
- *   - the orbit: one planet per skill (bigger = more progress, crimson = finished)
+ *   - the orbit: one planet per skill (bigger = more progress, azure = finished)
  *   - hours studied on each of the last 7 days
  *   - "Coming up": the nearest goal, the last study session, and on Sundays and
  *     Mondays "Your week in review" (recap.js)
@@ -153,7 +153,7 @@ function renderWeek(activities, settings) {
 
 /**
  * One planet per skill, spread over three rings. Size grows with progress;
- * finished skills are crimson. Built with DOM APIs (no innerHTML), so skill
+ * finished skills are azure. Built with DOM APIs (no innerHTML), so skill
  * names from an imported file can never become markup.
  */
 function renderOrbit(skills) {
@@ -199,7 +199,7 @@ function renderOrbit(skills) {
   setText(
     'home-orbit-caption',
     shown.length
-      ? 'Each planet is one of your skills. The bigger it is, the further along you are. Red means finished.'
+      ? 'Each planet is one of your skills. The bigger it is, the further along you are. Blue means finished.'
       : 'Add a skill and it will appear here as a planet.'
   );
 }

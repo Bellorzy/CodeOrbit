@@ -1,6 +1,6 @@
 # Security Policy
 
-CodeOrbit is a free, open-source study tracker for developers, made and maintained by **LET'S COOK — THE FOUNDRY**. It runs entirely in the browser: there is no server and no account, and data stays in the browser's `localStorage`. We take the security, data privacy, and integrity of our software seriously and appreciate the efforts of security researchers and open-source contributors who help us maintain a safe platform.
+CodeOrbit is a free, open-source study tracker for developers, made and maintained by **Bellorzy**. It runs entirely in the browser: there is no server and no account, and data stays in the browser's `localStorage`. We take the security, data privacy, and integrity of our software seriously and appreciate the efforts of security researchers and open-source contributors who help us maintain a safe platform.
 
 This security policy outlines the procedures for responsibly disclosing security vulnerabilities, our response and remediation workflow, supported versions, and the scope of our security coverage.
 
@@ -29,7 +29,7 @@ Please responsibly submit your report to the maintainers using one of the follow
 
 1. **GitHub Private Vulnerability Advisory (Recommended):**  
    Open a confidential report through GitHub's native advisory interface:  
-   👉 **[Submit a Private Security Advisory](https://github.com/LetsCook-Organization/CodeOrbit/security/advisories/new)**
+   👉 **[Submit a Private Security Advisory](https://github.com/Bellorzy/CodeOrbit/security/advisories/new)**
 
 2. **Direct Security Email:**  
    Send an encrypted or confidential email directly to our primary security contact:  
@@ -49,7 +49,7 @@ To help us investigate, triage, and remediate the issue effectively, please incl
 
 ## 3. Response & Remediation Process
 
-When a vulnerability report is submitted, **LET'S COOK — THE FOUNDRY** follows a structured incident response workflow:
+When a vulnerability report is submitted, **Bellorzy** follows a structured incident response workflow:
 
 ```text
 [ Report Received ] ──► [ Triage & Acknowledgment ] ──► [ Impact Assessment ]
@@ -84,12 +84,12 @@ The following assets and components are in-scope for security evaluations:
 - The two third-party scripts as CodeOrbit loads them (Chart.js and Lucide from jsDelivr, pinned with Subresource Integrity, see D-011), and how `sw.js` caches them.
 - Official repository configuration files and issue/PR templates (`.github/`).
 - GitHub Actions CI/CD workflows (`.github/workflows/*`).
-- The official live static deployment: `https://letscook-organization.github.io/CodeOrbit/`.
+- The official live static deployment: `https://bellorzy.github.io/CodeOrbit/`.
 - How data is saved and restored (the `localStorage` data, and checking backup files on restore). A backup file is untrusted input: anything in it that can run code or reach the page as HTML or a link is in scope.
 
 ### Out-of-Scope
 The following categories are generally **not** considered security vulnerabilities and should not be reported via the security advisory channel:
-- Standard user-interface bugs, layout quirks, or styling defects (report via [GitHub Issues](https://github.com/LetsCook-Organization/CodeOrbit/issues)).
+- Standard user-interface bugs, layout quirks, or styling defects (report via [GitHub Issues](https://github.com/Bellorzy/CodeOrbit/issues)).
 - Feature requests or enhancements.
 - Scenarios requiring physical, unrestricted access to an already unlocked user device.
 - Attacks relying on social engineering against maintainers or users.
@@ -113,7 +113,7 @@ When submitting a security report, please respect personal privacy:
 
 For any questions, security concerns, or confidential vulnerability reports:
 
-- **Organization:** LET'S COOK — THE FOUNDRY
+- **Organization:** Bellorzy
 - **Primary Security Email:** [foundry@letscook.co.in](mailto:foundry@letscook.co.in)
-- **GitHub Repository:** [https://github.com/LetsCook-Organization/CodeOrbit](https://github.com/LetsCook-Organization/CodeOrbit)
-- **Security Advisories:** [https://github.com/LetsCook-Organization/CodeOrbit/security/advisories](https://github.com/LetsCook-Organization/CodeOrbit/security/advisories)
+- **GitHub Repository:** [https://github.com/Bellorzy/CodeOrbit](https://github.com/Bellorzy/CodeOrbit)
+- **Security Advisories:** [https://github.com/Bellorzy/CodeOrbit/security/advisories](https://github.com/Bellorzy/CodeOrbit/security/advisories)

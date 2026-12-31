@@ -1,10 +1,10 @@
 # Screenshots
 
-Real screenshots of CodeOrbit for the main README (issue [#12](https://github.com/LetsCook-Organization/CodeOrbit/issues/12)) and for talks or posts.
+Real screenshots of CodeOrbit for the main README (issue [#12](https://github.com/Bellorzy/CodeOrbit/issues/12)) and for talks or posts.
 
 ## What to capture
 
-Open the live app at <https://letscook-organization.github.io/CodeOrbit/>. On a first visit, press **Try it with sample data first** (or go to **Settings → Your data → Load sample data**) so every screen has data. Never capture your own data.
+Open the live app at <https://bellorzy.github.io/CodeOrbit/>. On a first visit, press **Try it with sample data first** (or go to **Settings → Your data → Load sample data**) so every screen has data. Never capture your own data.
 
 | File name | Page | Size | What should be visible |
 | :--- | :--- | :--- | :--- |

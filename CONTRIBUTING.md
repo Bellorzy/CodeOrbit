@@ -2,7 +2,7 @@
 
 Welcome to **CodeOrbit**! We are thrilled that you are interested in contributing.
 
-CodeOrbit is a free, open-source study tracker for people learning to code, made by **Let's Cook — The Foundry**. You add the skills you are learning, the time you study, your projects and your goals, and CodeOrbit shows your progress. Everything stays in your own browser.
+CodeOrbit is a free, open-source study tracker for people learning to code, made by **Bellorzy**. You add the skills you are learning, the time you study, your projects and your goals, and CodeOrbit shows your progress. Everything stays in your own browser.
 
 We actively encourage and welcome contributions from developers of **all skill levels** — especially beginners making their very first open-source contributions!
 
@@ -35,7 +35,7 @@ Node.js is only needed if you want to run the automated code checks on your own 
 - Git installed on your computer.
 
 ### Step 1: Fork the Repository
-Click the **Fork** button at the top-right corner of the [CodeOrbit GitHub repository](https://github.com/LetsCook-Organization/CodeOrbit) to create your personal copy under `your-username/CodeOrbit`.
+Click the **Fork** button at the top-right corner of the [CodeOrbit GitHub repository](https://github.com/Bellorzy/CodeOrbit) to create your personal copy under `your-username/CodeOrbit`.
 
 ### Step 2: Clone Your Fork
 Clone your newly forked repository to your local machine:
@@ -48,7 +48,7 @@ cd CodeOrbit
 Add the upstream remote so you can easily sync with the official repository:
 
 ```bash
-git remote add upstream https://github.com/LetsCook-Organization/CodeOrbit.git
+git remote add upstream https://github.com/Bellorzy/CodeOrbit.git
 git remote -v
 ```
 
@@ -78,7 +78,7 @@ Choose any of the simple options below:
 Follow this step-by-step workflow when working on a change:
 
 ### 1. Find or Propose an Issue
-- Browse the [GitHub Issues](https://github.com/LetsCook-Organization/CodeOrbit/issues) tab. Look for issues labeled `good first issue`, `documentation`, `bug`, or `enhancement`.
+- Browse the [GitHub Issues](https://github.com/Bellorzy/CodeOrbit/issues) tab. Look for issues labeled `good first issue`, `documentation`, `bug`, or `enhancement`.
 - If you have an idea for a new feature or notice a bug that hasn't been reported, please open an issue first using our **Bug Report** or **Feature Request** templates before writing code.
 - Comment on the issue you wish to work on so maintainers can assign it to you and avoid duplicate work.
 
@@ -159,7 +159,7 @@ Push your branch to your GitHub fork:
 git push origin your-branch-name
 ```
 
-1. Navigate to the [CodeOrbit GitHub repository](https://github.com/LetsCook-Organization/CodeOrbit).
+1. Navigate to the [CodeOrbit GitHub repository](https://github.com/Bellorzy/CodeOrbit).
 2. You will see a banner prompting you to **"Compare & pull request"**. Click it.
 3. Complete the **Pull Request Template** provided:
    - Provide a concise summary of what was changed and why.
@@ -180,8 +180,8 @@ Every open issue says which files to change and exactly what "done" means. Use t
 
 | Label | Meaning |
 | :--- | :--- |
-| [`good first issue`](https://github.com/LetsCook-Organization/CodeOrbit/issues?q=is%3Aopen+label%3A%22good+first+issue%22) | Small, well-defined, a few hours. Start here. |
-| [`help wanted`](https://github.com/LetsCook-Organization/CodeOrbit/issues?q=is%3Aopen+label%3A%22help+wanted%22) | Bigger tasks the maintainers would love help with |
+| [`good first issue`](https://github.com/Bellorzy/CodeOrbit/issues?q=is%3Aopen+label%3A%22good+first+issue%22) | Small, well-defined, a few hours. Start here. |
+| [`help wanted`](https://github.com/Bellorzy/CodeOrbit/issues?q=is%3Aopen+label%3A%22help+wanted%22) | Bigger tasks the maintainers would love help with |
 | `difficulty: easy` / `medium` / `hard` | Rough size. **Hard** issues need a design agreed in the comments before any code. |
 | `bug`, `tests`, `accessibility`, `data`, `dates & timezones`, `documentation`, `enhancement` | What area the work is in |
 

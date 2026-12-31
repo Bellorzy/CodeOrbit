@@ -1,9 +1,9 @@
 /* ==========================================================================
    CODEORBIT — DESIGN TOKENS & BASE STYLES
-   Made by Let's Cook. Look: space x Let's Cook x Swiss (docs/DECISIONS.md, D-020),
+   Made by Bellorzy. Look: space x Bellorzy x Swiss (docs/DECISIONS.md, D-020, D-027),
    dark only (D-025).
-   Black and white with one crimson accent, a strict grid, big numbers,
-   mono labels, slow decorative motion only.
+   Deep navy with one azure accent (orange only for warnings), a strict grid,
+   big numbers, mono labels, slow decorative motion only.
    ========================================================================== */
 
 /* Fonts are served from this repo (no Google Fonts request). SIL OFL 1.1, see assets/fonts/. */
@@ -27,42 +27,43 @@
   color-scheme: dark;
 
   /* Surfaces */
-  --bg-main: #0a0a0b;
-  --bg-secondary: #0d0d0f;
-  --bg-card: #0d0d0f;
-  --bg-card-elevated: #121214;
-  --bg-card-hover: #17171a;
-  --bg-input: #121214;
-  --bg-topbar: rgba(10, 10, 11, 0.88);
-  --overlay: rgba(0, 0, 0, 0.72);
-  --avatar-bg: #121214;
-  --tint: rgba(245, 245, 244, 0.06); /* faint white wash, e.g. the focus ring */
+  --bg-main: #070c17;
+  --bg-secondary: #0b1322;
+  --bg-card: #0b1322;
+  --bg-card-elevated: #101a2c;
+  --bg-card-hover: #15213a;
+  --bg-input: #101a2c;
+  --bg-topbar: rgba(7, 12, 23, 0.88);
+  --overlay: rgba(2, 5, 12, 0.72);
+  --avatar-bg: #101a2c;
+  --tint: rgba(232, 236, 243, 0.06); /* faint white wash, e.g. the focus ring */
 
-  /* Brand: Let's Cook crimson. Fill colour carries white text only;
-     on dark backgrounds crimson TEXT uses --accent-text so it stays readable. */
-  --primary: #b8002f;
-  --primary-hover: #9c0028;
-  --primary-subtle: rgba(184, 0, 47, 0.14);
-  --accent-text: #ff4d6a;
+  /* Brand: Bellorzy azure. Fill colour carries white text only (4.9:1);
+     on dark backgrounds azure TEXT uses --accent-text so it stays readable. */
+  --primary: #1f6fd6;
+  --primary-hover: #1a5db5;
+  --primary-subtle: rgba(31, 111, 214, 0.16);
+  --accent-text: #5eaeff;
 
-  /* Status */
+  /* Status. Bellorzy orange is the warning colour; danger stays a clear red,
+     so it never looks like the brand accent. */
   --success: #6fd39b;
-  --warning: #e8b04b;
-  --danger: #ff4d6a;
-  --danger-subtle: rgba(255, 77, 106, 0.12);
+  --warning: #ff9a3c;
+  --danger: #ff5d6c;
+  --danger-subtle: rgba(255, 93, 108, 0.12);
 
   /* Text */
-  --text-primary: #ebebea; /* slightly off-white: pure white on black glares */
-  --text-secondary: #b9b9be;
-  --text-muted: #8f8f95;
-  --text-inverse: #0a0a0b;
+  --text-primary: #e8ecf3; /* slightly off-white: pure white on navy glares */
+  --text-secondary: #b4bccb;
+  --text-muted: #8a94a6;
+  --text-inverse: #070c17;
 
   /* Lines */
-  --border: #2c2c31;
-  --border-strong: #3a3a40;
-  --border-hover: #4a4a52;
-  --border-light: #1e1e22;
-  --border-focus: #ff4d6a;
+  --border: #26324a;
+  --border-strong: #33405a;
+  --border-hover: #46546f;
+  --border-light: #18223a;
+  --border-focus: #5eaeff;
 
   /* Type */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;

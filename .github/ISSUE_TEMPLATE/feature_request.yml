@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you for suggesting an enhancement to **CodeOrbit** under **LET'S COOK — THE FOUNDRY**!
+        Thank you for suggesting an enhancement to **CodeOrbit** under **Bellorzy**!
         CodeOrbit is built on core principles: 100% client-side, zero required backend, privacy-first, and beginner-accessible.
 
   - type: textarea

@@ -3,7 +3,7 @@
  * Line icons drawn as inline SVG strings, so they show up immediately after any
  * re-render (Lucide only swaps <i data-lucide> tags when createIcons() runs).
  * They replace the emoji the old design used: emoji look different on every
- * device and clash with the black/white/crimson look.
+ * device and clash with the navy/white/azure look.
  */
 
 const PATHS = {

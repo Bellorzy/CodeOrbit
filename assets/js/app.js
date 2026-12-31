@@ -2,7 +2,7 @@
  * CODEORBIT — START-UP
  * Runs each start-up step on its own (one failing step cannot stop the rest),
  * owns the single data-changed listener, the keyboard shortcuts, the starfield
- * and offline support. Made by Let's Cook.
+ * and offline support. Made by Bellorzy.
  */
 
 import { navigation } from './navigation.js';
@@ -204,7 +204,7 @@ function initStarfield() {
         }
       }
 
-      ctx.fillStyle = `rgba(248, 250, 252, ${s.alpha})`;
+      ctx.fillStyle = `rgba(232, 236, 243, ${s.alpha})`;
       ctx.beginPath();
       ctx.arc(s.x, s.y, s.size, 0, Math.PI * 2);
       ctx.fill();
