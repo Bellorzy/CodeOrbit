@@ -27,7 +27,8 @@ import {
   projectStatusLabel,
   typeLabel,
   skillLabel,
-  GENERAL_SKILL
+  GENERAL_SKILL,
+  finishBeforeStart
 } from '../assets/js/utils.js';
 import { freezeTime, TZ } from './helpers/clock.js';
 
@@ -38,6 +39,14 @@ const sessions = (...dates) => dates.map((date, i) => ({ id: `a${i}`, date, dura
 const localNoon = (y, m, d) => new Date(y, m - 1, d, 12, 0, 0);
 
 describe('escapeHTML', () => {
+  test('a finish date before the start date is a conflict; same day and empty dates are not', () => {
+    assert.equal(finishBeforeStart('2026-11-20', '2026-11-10'), true);
+    assert.equal(finishBeforeStart('2026-11-10', '2026-11-10'), false);
+    assert.equal(finishBeforeStart('2026-11-10', '2026-11-20'), false);
+    assert.equal(finishBeforeStart('', '2026-11-10'), false);
+    assert.equal(finishBeforeStart('2026-11-10', ''), false);
+  });
+
   test('escapes every character that can break out of HTML', () => {
     assert.equal(
       escapeHTML(`<img src=x onerror="alert('x')">&`),
