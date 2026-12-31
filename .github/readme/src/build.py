@@ -1,5 +1,5 @@
 """Builds the animated README graphics for CodeOrbit.
-Style: Bellorzy brand (deep navy / white / azure #1F6FD6) + space + Swiss design
+Style: Bellorzy brand kit (Midnight #0A1230 / Mist / Azure #1FA2FF, Onest type) + space + Swiss design
 (strict grid, flush-left grotesque type, numbered sections, mono labels, clean motion).
 All motion respects prefers-reduced-motion.
 """
@@ -10,12 +10,12 @@ import os
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.dirname(HERE)  # .github/readme
 MARK = os.path.join(HERE, '..', '..', '..', 'assets', 'images', 'codeorbit-mark.svg')  # same mark as the app
-ACCENT = '#1F6FD6'        # Bellorzy azure (fills, rules)
-ACCENT_LIGHT = '#5EAEFF'  # azure tuned for text on navy
-INK = '#070C17'           # Bellorzy deep navy
-WHITE = '#E8ECF3'
-GREY = '#8A94A6'
-SOFT = '#B4BCCB'          # body text on navy
+ACCENT = '#1FA2FF'        # Bellorzy Azure (shapes, rules)
+ACCENT_LIGHT = '#57B9FF'  # Azure 400: text on Midnight
+INK = '#0A1230'           # Bellorzy Midnight
+WHITE = '#EEF2FF'           # Mist
+GREY = '#8E96B8'
+SOFT = '#B4BEE0'          # Haze: body text on Midnight
 LINE = '#FFFFFF'
 
 REDUCED = '@media (prefers-reduced-motion: reduce){*{animation:none!important}}'
@@ -172,7 +172,7 @@ def divider():
 .halo{{animation:blink 2.2s ease-in-out infinite}}
 {REDUCED}
 </style>
-<g stroke="#8A94A6" stroke-opacity=".55" stroke-width="1"><line x1="72" y1="20" x2="{W - 72}" y2="20"/>{ticks}</g>
+<g stroke="#8E96B8" stroke-opacity=".55" stroke-width="1"><line x1="72" y1="20" x2="{W - 72}" y2="20"/>{ticks}</g>
 {dot}
 </svg>'''
     open(f'{OUT}/divider.svg', 'w').write(svg)
@@ -212,7 +212,7 @@ def how():
     for i, (num, title, lines) in enumerate(steps):
         x0 = X + i * col_w
         g = [f'<g class="c{i + 1}">']
-        g.append(f'<rect x="{x0:.1f}" y="{top}" width="{col_w - 40:.1f}" height="2" fill="{ACCENT if i == 2 else "#33405A"}"/>')
+        g.append(f'<rect x="{x0:.1f}" y="{top}" width="{col_w - 40:.1f}" height="2" fill="{ACCENT if i == 2 else "#343C5C"}"/>')
         n, _ = text(num, 'black', 72, x0 - 3, top + 92, -0.04, ACCENT_LIGHT)
         g.append(n)
         t, _ = text(title, 'mono', 14, x0, top + 132, 0.18, WHITE)
@@ -237,7 +237,7 @@ def how():
     p.append(f'<path d="M{X} {sy + 6} L{X + 9} {sy - 10} L{X + 18} {sy + 6} Z" fill="{ACCENT}"/>')
     wt, ww = text('Clearing your browser data deletes it.', 'bold', 18, X + 32, sy + 4, 0, WHITE)
     p.append(wt)
-    wt2, _ = text('Back up any time: Settings › Your data › Download backup.', 'medium', 18, X + 32 + ww + 10, sy + 4, 0, GREY)
+    wt2, _ = text('Back up any time: Settings → Your data → Download backup.', 'medium', 18, X + 32 + ww + 10, sy + 4, 0, GREY)
     p.append(wt2)
     p.append('</g></svg>')
     open(f'{OUT}/how-it-works.svg', 'w').write('\n'.join(p))
@@ -246,7 +246,7 @@ def how():
 
 def footer():
     W, H = 1280, 380
-    mark = b64(MARK)
+    owl = b64(os.path.join(HERE, 'bellorzy-owl-on-dark.svg'))  # from the Bellorzy brand kit
     p = [f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Built by Bellorzy. See the Unseen.">
 <style>
 @keyframes tw{{0%,100%{{opacity:.15}}50%{{opacity:.9}}}}
@@ -280,8 +280,8 @@ def footer():
     p.append(f'<circle cx="{cx}" cy="{cy}" r="118" fill="none" stroke="#fff" stroke-opacity=".14"/>')
     p.append(f'<g class="ring"><circle cx="{cx + 118}" cy="{cy}" r="6" fill="{ACCENT_LIGHT}"/></g>')
     p.append(f'<circle cx="{cx}" cy="{cy}" r="82" fill="none" stroke="{ACCENT_LIGHT}" stroke-opacity=".5" stroke-dasharray="2 7"/>')
-    mw, mh = 150, 94
-    p.append(f'<image x="{cx - mw / 2}" y="{cy - mh / 2}" width="{mw}" height="{mh}" href="data:image/svg+xml;base64,{mark}" xlink:href="data:image/svg+xml;base64,{mark}"/>')
+    mw, mh = 104, 119  # owl is 871 x 1000
+    p.append(f'<image x="{cx - mw / 2}" y="{cy - mh / 2}" width="{mw}" height="{mh}" href="data:image/svg+xml;base64,{owl}" xlink:href="data:image/svg+xml;base64,{owl}"/>')
     p.append('</g></svg>')
     open(f'{OUT}/footer.svg', 'w').write('\n'.join(p))
 

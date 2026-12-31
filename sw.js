@@ -12,7 +12,7 @@
  * and bump CACHE_VERSION when you remove or rename one.
  */
 
-const CACHE_VERSION = 'codeorbit-v3';
+const CACHE_VERSION = 'codeorbit-v4';
 
 const APP_FILES = [
   './',
@@ -39,7 +39,7 @@ const APP_FILES = [
   'assets/js/skills.js',
   'assets/js/storage.js',
   'assets/js/utils.js',
-  'assets/fonts/inter-latin-var.woff2',
+  'assets/fonts/onest-latin-var.woff2',
   'assets/fonts/jetbrains-mono-latin-500.woff2',
   'assets/images/apple-touch-icon.png',
   'assets/images/favicon-32.png',

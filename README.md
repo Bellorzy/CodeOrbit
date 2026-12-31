@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <a href="https://bellorzy.github.io/CodeOrbit/"><img src="https://img.shields.io/badge/Open_the_app-Live-1F6FD6?style=for-the-badge&labelColor=070C17" alt="Open the live app"></a>
-  <a href="https://github.com/Bellorzy/CodeOrbit/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Bellorzy/CodeOrbit/ci.yml?branch=main&style=for-the-badge&label=checks&labelColor=070C17" alt="Checks: lint, format and tests"></a>
-  <a href="https://github.com/Bellorzy/CodeOrbit/releases"><img src="https://img.shields.io/github/v/release/Bellorzy/CodeOrbit?style=for-the-badge&label=version&color=E8ECF3&labelColor=070C17" alt="Latest version"></a>
-  <a href="https://github.com/Bellorzy/CodeOrbit/issues?q=is%3Aopen+label%3A%22good+first+issue%22"><img src="https://img.shields.io/github/issues/Bellorzy/CodeOrbit/good%20first%20issue?style=for-the-badge&label=good%20first%20issues&color=1F6FD6&labelColor=070C17" alt="Good first issues"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-E8ECF3?style=for-the-badge&labelColor=070C17" alt="MIT license"></a>
+  <a href="https://bellorzy.github.io/CodeOrbit/"><img src="https://img.shields.io/badge/Open_the_app-Live-2B55FF?style=for-the-badge&labelColor=0A1230" alt="Open the live app"></a>
+  <a href="https://github.com/Bellorzy/CodeOrbit/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Bellorzy/CodeOrbit/ci.yml?branch=main&style=for-the-badge&label=checks&labelColor=0A1230" alt="Checks: lint, format and tests"></a>
+  <a href="https://github.com/Bellorzy/CodeOrbit/releases"><img src="https://img.shields.io/github/v/release/Bellorzy/CodeOrbit?style=for-the-badge&label=version&color=EEF2FF&labelColor=0A1230" alt="Latest version"></a>
+  <a href="https://github.com/Bellorzy/CodeOrbit/issues?q=is%3Aopen+label%3A%22good+first+issue%22"><img src="https://img.shields.io/github/issues/Bellorzy/CodeOrbit/good%20first%20issue?style=for-the-badge&label=good%20first%20issues&color=2B55FF&labelColor=0A1230" alt="Good first issues"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-EEF2FF?style=for-the-badge&labelColor=0A1230" alt="MIT license"></a>
 </p>
 
 <p align="center">
@@ -189,7 +189,7 @@ CodeOrbit/
 ├── sw.js, manifest.webmanifest ← lets CodeOrbit be installed and work offline
 ├── assets/
 │   ├── css/              ← how it looks (colours, layout, animations, mobile)
-│   ├── fonts/            ← Inter and JetBrains Mono, served from here (no font website)
+│   ├── fonts/            ← Onest and JetBrains Mono, served from here (no font website)
 │   ├── images/           ← CodeOrbit mark and app icons
 │   └── js/
 │       ├── app.js        ← START HERE. Starts the app and connects everything.
@@ -239,7 +239,7 @@ If you understand this loop, you understand the app.
 | **HTML, CSS, JavaScript** | The whole app, using built-in JavaScript modules |
 | **[Chart.js](https://www.chartjs.org/) 4.4.7** | The charts |
 | **[Lucide](https://lucide.dev/) 1.70.0** | The icons |
-| **[Inter](https://rsms.me/inter/) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/)** | The fonts (free, SIL Open Font License), served from this repository |
+| **[Onest](https://fonts.google.com/specimen/Onest) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/)** | The fonts (free, SIL Open Font License), served from this repository |
 | **localStorage** | Saving your data in your browser |
 | **A service worker** (`sw.js`) | Opening without internet, and installing as an app |
 | **GitHub Pages** | Hosting the live site |
@@ -392,6 +392,13 @@ Yes. Start with issue <a href="https://github.com/Bellorzy/CodeOrbit/issues/12">
 <img src=".github/readme/divider.svg" width="100%" alt="">
 
 ## 12 — About Bellorzy
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/readme/bellorzy-logo-dark.svg">
+    <img src=".github/readme/bellorzy-logo-light.svg" width="300" alt="Bellorzy logo: an owl next to the word Bellorzy.">
+  </picture>
+</p>
 
 **Bellorzy** is a student-founded tech brand from India. It was called **Let's Cook** until January 2027, which is why some older posts and links still use that name. CodeOrbit is one of its open-source projects: built in public so that learners can practise real teamwork with Git, GitHub, code review and shipping.
 

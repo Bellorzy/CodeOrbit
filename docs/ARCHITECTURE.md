@@ -56,7 +56,7 @@ codeorbit/
 │   │   ├── analytics.js        # Progress page (route #analytics): score, badges count, charts, "What we noticed"
 │   │   ├── settings.js         # Profile, profile picture, study goals, sounds, backup/restore, sample data, install
 │   │   └── charts.js           # Chart.js setup (navy, white, grey, azure) & lifecycle
-│   ├── fonts/                  # Inter + JetBrains Mono (SIL OFL), served locally (D-021)
+│   ├── fonts/                  # Onest + JetBrains Mono (SIL OFL), served locally (D-021)
 │   └── images/
 │       ├── codeorbit-mark.svg      # CodeOrbit mark (top bar, Home orbit, Settings)
 │       └── icon-*.png, apple-touch-icon.png, favicon-32.png  # App icons (manifest, browser tab)

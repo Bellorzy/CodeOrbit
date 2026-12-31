@@ -10,25 +10,25 @@ class ChartManager {
     this.instances = new Map();
   }
 
-  /** Chart colours: navy background, cool greys, one azure (D-020, D-027). */
+  /** Chart colours: Midnight background, cool greys, Azure accent (D-020, D-027). */
   getColors() {
     return {
-      textColor: '#8A94A6',
-      gridColor: 'rgba(38, 50, 74, 0.7)',
-      tooltipBg: '#101A2C',
-      tooltipText: '#E8ECF3',
-      tooltipBorder: '#33405A',
-      bar: '#B4BCCB',
-      accent: '#1F6FD6',
+      textColor: '#8E96B8',
+      gridColor: 'rgba(39, 46, 73, 0.7)',
+      tooltipBg: '#161E3A',
+      tooltipText: '#EEF2FF',
+      tooltipBorder: '#343C5C',
+      bar: '#B4BEE0',
+      accent: '#1FA2FF',
       palette: [
-        '#1F6FD6',
-        '#E8ECF3',
-        '#8A94A6',
-        '#5EAEFF',
-        '#46546F',
-        '#B4BCCB',
-        '#26324A',
-        '#FF9A3C'
+        '#1FA2FF',
+        '#EEF2FF',
+        '#8E96B8',
+        '#2B55FF',
+        '#40465E',
+        '#B4BEE0',
+        '#272E49',
+        '#FF7A47'
       ]
     };
   }
@@ -111,14 +111,14 @@ class ChartManager {
         scales: {
           x: {
             grid: { display: false },
-            ticks: { color: theme.textColor, font: { family: 'Inter', size: 12 } }
+            ticks: { color: theme.textColor, font: { family: 'Onest', size: 12 } }
           },
           y: {
             beginAtZero: true,
             grid: { color: theme.gridColor },
             ticks: {
               color: theme.textColor,
-              font: { family: 'Inter', size: 12 },
+              font: { family: 'Onest', size: 12 },
               callback: v => `${v}h`
             }
           }
@@ -154,8 +154,8 @@ class ChartManager {
     }
 
     const fillGrad = ctx.createLinearGradient(0, 0, 0, 280);
-    fillGrad.addColorStop(0, 'rgba(31, 111, 214, 0.24)');
-    fillGrad.addColorStop(1, 'rgba(31, 111, 214, 0)');
+    fillGrad.addColorStop(0, 'rgba(31, 162, 255, 0.24)');
+    fillGrad.addColorStop(1, 'rgba(31, 162, 255, 0)');
 
     const chart = new Chart(ctx, {
       type: 'line',
@@ -197,7 +197,7 @@ class ChartManager {
             grid: { display: false },
             ticks: {
               color: theme.textColor,
-              font: { family: 'Inter', size: 11 },
+              font: { family: 'Onest', size: 11 },
               maxTicksLimit: 10
             }
           },
@@ -206,7 +206,7 @@ class ChartManager {
             grid: { color: theme.gridColor },
             ticks: {
               color: theme.textColor,
-              font: { family: 'Inter', size: 11 },
+              font: { family: 'Onest', size: 11 },
               callback: v => `${v}h`
             }
           }
@@ -260,7 +260,7 @@ class ChartManager {
             position: 'bottom',
             labels: {
               color: theme.textColor,
-              font: { family: 'Inter', size: 12 },
+              font: { family: 'Onest', size: 12 },
               padding: 14
             }
           },
@@ -327,7 +327,7 @@ class ChartManager {
             position: 'bottom',
             labels: {
               color: theme.textColor,
-              font: { family: 'Inter', size: 12 },
+              font: { family: 'Onest', size: 12 },
               padding: 12
             }
           },
@@ -400,11 +400,11 @@ class ChartManager {
           x: {
             beginAtZero: true,
             grid: { color: theme.gridColor },
-            ticks: { color: theme.textColor, font: { family: 'Inter', size: 11 } }
+            ticks: { color: theme.textColor, font: { family: 'Onest', size: 11 } }
           },
           y: {
             grid: { display: false },
-            ticks: { color: theme.textColor, font: { family: 'Inter', size: 11 } }
+            ticks: { color: theme.textColor, font: { family: 'Onest', size: 11 } }
           }
         }
       }

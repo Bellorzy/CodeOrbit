@@ -9,8 +9,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ## [Unreleased]
 
 ### Changed
-- Let's Cook is now **Bellorzy**. The app has a new look to match: deep navy with an azure accent, and orange for warnings.
-- CodeOrbit has its own icon: a planet with a ring and a small orange moon, in the top bar, on Home, in Settings and as the installed app icon.
+- Let's Cook is now **Bellorzy**. The app follows the Bellorzy brand: Midnight blue background, Sapphire buttons, Azure highlights, Ember for warnings, and the Onest font.
+- CodeOrbit has its own icon: a planet with a ring and a small Ember moon, in the top bar, on Home, in Settings and as the installed app icon.
 - The app moved to a new address: **bellorzy.github.io/CodeOrbit**. Data saved at the old address does not move by itself.
 
 ### Fixed

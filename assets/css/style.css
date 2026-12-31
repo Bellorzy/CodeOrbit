@@ -2,17 +2,17 @@
    CODEORBIT — DESIGN TOKENS & BASE STYLES
    Made by Bellorzy. Look: space x Bellorzy x Swiss (docs/DECISIONS.md, D-020, D-027),
    dark only (D-025).
-   Deep navy with one azure accent (orange only for warnings), a strict grid,
-   big numbers, mono labels, slow decorative motion only.
+   Bellorzy Midnight with one Sapphire accent (Azure for shapes, Ember only for
+   warnings), a strict grid, big numbers, mono labels, slow decorative motion only.
    ========================================================================== */
 
 /* Fonts are served from this repo (no Google Fonts request). SIL OFL 1.1, see assets/fonts/. */
 @font-face {
-  font-family: 'Inter';
+  font-family: 'Onest';
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url('../fonts/inter-latin-var.woff2') format('woff2');
+  src: url('../fonts/onest-latin-var.woff2') format('woff2');
 }
 
 @font-face {
@@ -26,47 +26,48 @@
 :root {
   color-scheme: dark;
 
-  /* Surfaces */
-  --bg-main: #070c17;
-  --bg-secondary: #0b1322;
-  --bg-card: #0b1322;
-  --bg-card-elevated: #101a2c;
-  --bg-card-hover: #15213a;
-  --bg-input: #101a2c;
-  --bg-topbar: rgba(7, 12, 23, 0.88);
-  --overlay: rgba(2, 5, 12, 0.72);
-  --avatar-bg: #101a2c;
-  --tint: rgba(232, 236, 243, 0.06); /* faint white wash, e.g. the focus ring */
+  /* Surfaces: Bellorzy Midnight (#0A1230), lighter steps for cards */
+  --bg-main: #0a1230;
+  --bg-secondary: #111a3a;
+  --bg-card: #111a3a;
+  --bg-card-elevated: #161e3a;
+  --bg-card-hover: #1d2648;
+  --bg-input: #161e3a;
+  --bg-topbar: rgba(10, 18, 48, 0.88);
+  --overlay: rgba(4, 8, 24, 0.72);
+  --avatar-bg: #161e3a;
+  --tint: rgba(238, 242, 255, 0.06); /* faint Mist wash, e.g. the focus ring */
 
-  /* Brand: Bellorzy azure. Fill colour carries white text only (4.9:1);
-     on dark backgrounds azure TEXT uses --accent-text so it stays readable. */
-  --primary: #1f6fd6;
-  --primary-hover: #1a5db5;
-  --primary-subtle: rgba(31, 111, 214, 0.16);
-  --accent-text: #5eaeff;
+  /* Brand (docs/DECISIONS.md D-027, from the Bellorzy brand kit):
+     Sapphire #2B55FF for buttons and fills, white text on it (5.5:1).
+     Azure #1FA2FF for shapes; its lighter step #57B9FF for links and focus on Midnight.
+     Ember #FF7A47 is the one small highlight, used here as the warning colour. */
+  --primary: #2b55ff;
+  --primary-hover: #2448d6;
+  --primary-subtle: rgba(43, 85, 255, 0.18);
+  --accent-text: #57b9ff;
 
-  /* Status. Bellorzy orange is the warning colour; danger stays a clear red,
-     so it never looks like the brand accent. */
+  /* Status. Danger is a pink red, so it is not mistaken for Ember. */
   --success: #6fd39b;
-  --warning: #ff9a3c;
-  --danger: #ff5d6c;
-  --danger-subtle: rgba(255, 93, 108, 0.12);
+  --warning: #ff7a47;
+  --danger: #ff5a7a;
+  --danger-subtle: rgba(255, 90, 122, 0.12);
 
-  /* Text */
-  --text-primary: #e8ecf3; /* slightly off-white: pure white on navy glares */
-  --text-secondary: #b4bccb;
-  --text-muted: #8a94a6;
-  --text-inverse: #070c17;
+  /* Text: Mist and Haze from the brand kit */
+  --text-primary: #eef2ff;
+  --text-secondary: #b4bee0;
+  --text-muted: #8e96b8;
+  --text-inverse: #0a1230;
 
   /* Lines */
-  --border: #26324a;
-  --border-strong: #33405a;
-  --border-hover: #46546f;
-  --border-light: #18223a;
-  --border-focus: #5eaeff;
+  --border: #272e49;
+  --border-strong: #343c5c;
+  --border-hover: #40465e;
+  --border-light: #1a2244;
+  --border-focus: #57b9ff;
 
   /* Type */
-  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Onest', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 
   --text-xs: 0.75rem; /* 12px */

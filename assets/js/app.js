@@ -204,7 +204,7 @@ function initStarfield() {
         }
       }
 
-      ctx.fillStyle = `rgba(232, 236, 243, ${s.alpha})`;
+      ctx.fillStyle = `rgba(238, 242, 255, ${s.alpha})`;
       ctx.beginPath();
       ctx.arc(s.x, s.y, s.size, 0, Math.PI * 2);
       ctx.fill();

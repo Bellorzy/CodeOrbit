@@ -10,11 +10,11 @@ import os
 # Folder with the font files (see README.md in this folder)
 F = os.environ.get('CODEORBIT_FONTS', os.path.join(os.path.dirname(__file__), 'fonts'))
 FONTS = {
-    'black': f'{F}/Inter_900Black.ttf',
-    'xbold': f'{F}/Inter_800ExtraBold.ttf',
-    'bold': f'{F}/Inter_700Bold.ttf',
-    'medium': f'{F}/Inter_500Medium.ttf',
-    'regular': f'{F}/Inter_400Regular.ttf',
+    'black': f'{F}/Onest_900Black.ttf',
+    'xbold': f'{F}/Onest_800ExtraBold.ttf',
+    'bold': f'{F}/Onest_700Bold.ttf',
+    'medium': f'{F}/Onest_500Medium.ttf',
+    'regular': f'{F}/Onest_400Regular.ttf',
     'mono': f'{F}/JetBrainsMono_500Medium.ttf',
 }
 _cache = {}
