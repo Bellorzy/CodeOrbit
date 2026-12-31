@@ -7,6 +7,7 @@
 import { storage } from './storage.js';
 import {
   daysUntil,
+  finishBeforeStart,
   escapeHTML,
   formatDate,
   formatDaysUntil,
@@ -380,6 +381,11 @@ function handleProjectFormSubmit(e) {
   }
   if (liveDemoUrl && !safeUrl(liveDemoUrl)) {
     toast.error('Check the link', 'The live site link must start with http:// or https://');
+    return;
+  }
+
+  if (finishBeforeStart(startDate, targetDate)) {
+    toast.error('Check the dates', 'The finish date cannot be before the start date.');
     return;
   }
 

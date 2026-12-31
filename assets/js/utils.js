@@ -259,6 +259,18 @@ export function formatDaysUntil(days, { capitalizeToday = false, futureStyle = '
 }
 
 /**
+ * True when a finish date is earlier than a start date. Both are YYYY-MM-DD strings,
+ * which sort correctly as text. An empty date never counts as a conflict.
+ * @param {string} startDate - Start date (YYYY-MM-DD) or ''
+ * @param {string} finishDate - Finish date (YYYY-MM-DD) or ''
+ * @returns {boolean}
+ */
+export function finishBeforeStart(startDate, finishDate) {
+  if (!startDate || !finishDate) return false;
+  return finishDate < startDate;
+}
+
+/**
  * Formats duration in minutes into a human-friendly string (e.g. "1h 45m" or "45m")
  * @param {number} minutes - Duration in minutes
  * @returns {string} Formatted duration
